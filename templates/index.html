@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Govt Assistant 🇮🇳</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-landmark"></i>
+                <h1>Smart Govt Assistant</h1>
+            </div>
+            <div class="status">
+                <i class="fas fa-clock"></i>
+                <span id="time"></span>
+            </div>
+        </header>
+
+        <!-- User Info -->
+        <div class="user-info">
+            <input type="text" id="name" placeholder="👤 Your Name" maxlength="30">
+            <input type="number" id="age" placeholder="🎂 Your Age" min="1" max="120">
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <div id="chat" class="chat-messages"></div>
+            <div class="chat-input-container">
+                <input type="text" id="msg" placeholder="Ask about Passport, Driving License, Schemes..." maxlength="200">
+                <button onclick="sendMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+                <button onclick="clearChat()" class="clear-btn">
+                    <i class="fas fa-trash"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <button onclick="quickAsk('passport')"><i class="fas fa-passport"></i> Passport</button>
+            <button onclick="quickAsk('driving license')"><i class="fas fa-car"></i> DL</button>
+            <button onclick="quickAsk('voter id')"><i class="fas fa-vote-yea"></i> Voter ID</button>
+            <button onclick="quickAsk('scheme')"><i class="fas fa-gift"></i> Schemes</button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
